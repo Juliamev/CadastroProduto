@@ -18,5 +18,12 @@ public class CadastroProduto {
 
         System.out.print("Digite o preço: ");
         preco = scanner.nextDouble();
+
+        System.out.println("\n--- PRODUTO CADASTRADO ---");
+
+        System.out.println("Produto: " + nome);
+        System.out.println("Quantidade: " + quantidade);
+        System.out.printf("Preço: %.2f%n", preco);
+
     }
 }
